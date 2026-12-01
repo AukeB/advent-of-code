@@ -36,21 +36,22 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2015 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ✅ |   | ✅ | ✅ | ✅ | ✅  | ✅ |   |   |   |   |   |   |   |
 | 2025 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| 2026 |   |   |   |   |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 2026 | ✅ |   |   |   |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 ## Algorithms and tags
 
 | Year | Puzzle | Related to algorithm? | Description / tags |
 | --- | --- | --- | --- |
-| 2025 | 1 | - | Modular arithmatic, circular motion |
+| 2025 | 1 | - | Modular arithmetic, circular motion |
 | 2025 | 2 | - | Modular arithmetic, string processing, pattern matching |
 | 2025 | 3 | - | Arithmetic |
 | 2025 | 4 | Flood fill algorithm | Grid-based traversal, iterative propagation |
 | 2025 | 5 | - | Interval checking, linear scan |
-| 2025 | 6 | - | Matrix traversal, reverse computation, basic arithmatic |
+| 2025 | 6 | - | Matrix traversal, reverse computation, basic arithmetic |
 | 2025 | 7 | DFS / BFS | Tree traversal, graph simulation |
-| 2025 | 8 | MST / Kruskal's Algorithm | MST, graph |
+| 2025 | 8 | MST / Kruskal's algorithm | MST, graph |
 | 2025 | 9 | Graham's scan / Jarvis march | Geometry, grid-based analysis, convex hulls |
 | 2025 | 10 | Simplex algorithm / Branch and Bound | Linear algebra, linear optimization, integer linear programming |
-| 2025 | 11 | DFS | Graph traversal, pathfinding, directed graphs, constraint-based traversal, resursive search |
+| 2025 | 11 | DFS | Graph traversal, pathfinding, directed graphs, constraint-based traversal, recursive search |
 | 2025 | 12 | Bin packing / tiling problem | Bin packing problem, polyomino fitting problem, tiling problem, backtracking, CSP |
+| 2026 | 1 | - | Frequency counting, sorting |
