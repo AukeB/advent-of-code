@@ -36,7 +36,7 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2015 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ✅ |   | ✅ | ✅ | ✅ | ✅  | ✅ |   |   |   |   |   |   |   |
 | 2025 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| 2026 | ✅ | ✅ |   |   |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 2026 | ✅ | ✅ | ✅ |   |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 ## Algorithms and tags
 
@@ -56,3 +56,4 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 | 2025 | 12 | Bin packing / tiling problem | Bin packing problem, polyomino fitting problem, tiling problem, backtracking, CSP |
 | 2026 | 1 | - | Frequency counting, sorting |
 | 2026 | 2 | - | Modular arithmetic, greedy algorithm |
+| 2026 | 3 | - | Geometry, grid-based analysis, rotated squares, deduplication with sets |

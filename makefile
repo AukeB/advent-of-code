@@ -28,7 +28,6 @@ ty:
 
 # Notebooks excluded from ipynb export, one entry per file
 IPYNB_SKIP = $(addprefix notebooks/2026/, \
-	2026_day_03.py \
 	2026_day_04.py \
 	2026_day_05.py \
 	2026_day_06.py \
