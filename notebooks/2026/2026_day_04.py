@@ -208,19 +208,86 @@ def _(mo):
     return
 
 
+@app.function
+def exercise_04_2_total_fewest_instructions(raw_barcode: str) -> int:
+    """Find the fewest instructions for one very long barcode.
+
+    Each candidate pattern length is tried from 1 upwards. The barcode is cut
+    into chunks of that length, and the last chunk is padded with unknown colors
+    (6) to the full length, so the chunks form the rows of a grid. Each column
+    of the grid is one instruction of the pattern. The length is valid when, in
+    every column, all known colors are the same: the unknown colors can then be
+    filled in with that color.
+
+    Args:
+        raw_barcode (str): The barcode as color letters, with "?" for unknown
+            colors.
+
+    Returns:
+        pattern_length (int): The shortest valid pattern length. The whole
+            barcode is always a valid pattern, so an answer is always found.
+    """
+    barcode_int_mapping = {
+        "r": 0,
+        "o": 1,
+        "y": 2,
+        "g": 3,
+        "b": 4,
+        "v": 5,
+        "?": 6,
+    }
+
+    barcode = [barcode_int_mapping[color] for color in raw_barcode]
+
+    for pattern_length in range(1, len(barcode) + 1):
+        chunks = [
+            barcode[start : start + pattern_length]
+            for start in range(0, len(barcode), pattern_length)
+        ]
+
+        # Pad question marks / sixes at the end of chunk so we dont
+        # have to deal with edge case while iterating.
+        while len(chunks[-1]) < len(chunks[0]):
+            chunks[-1].append(6)
+
+        valid_pattern: bool = True
+
+        for col_index in range(len(chunks[0])):
+            # Stays 0 when the column has only unknown colors. The comparison
+            # below is then never reached, because every color equals 6.
+            first_non_question_mark_row_index: int = 0
+
+            for row_index in range(0, len(chunks)):
+                if chunks[row_index][col_index] != 6:
+                    first_non_question_mark_row_index: int = row_index
+
+            for row_index in range(0, len(chunks)):
+                if (
+                    chunks[row_index][col_index] == 6
+                    or chunks[row_index][col_index]
+                    == chunks[first_non_question_mark_row_index][col_index]
+                ):
+                    pass
+                else:
+                    valid_pattern = False
+
+        if valid_pattern:
+            return pattern_length
+
+    # Not reached: a pattern as long as the barcode always matches. This
+    # return only tells the type checkers that the function returns an int.
+    return len(barcode)
+
+
 @app.cell
 def _(barcode_data: list[str]):
-    very_long_barcode_data = ["".join(barcode_data)]
+    very_long_barcode = "".join(barcode_data)
 
-    # This does not scale unfortunately
-    # solution_04_2 = exercise_04_1_total_fewest_instructions(barcode_data=very_long_barcode_data)
+    solution_04_2 = exercise_04_2_total_fewest_instructions(
+        raw_barcode=very_long_barcode
+    )
 
-    # print(solution_04_2)
-    return
-
-
-@app.cell
-def _():
+    assert solution_04_2 == 1655
     return
 
 

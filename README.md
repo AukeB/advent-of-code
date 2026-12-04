@@ -36,7 +36,7 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2015 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ✅ |   | ✅ | ✅ | ✅ | ✅  | ✅ |   |   |   |   |   |   |   |
 | 2025 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| 2026 | ✅ | ✅ | ✅ |   |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 2026 | ✅ | ✅ | ✅ | ✅ |   |   |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
 
 ## Algorithms and tags
 
@@ -57,3 +57,4 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 | 2026 | 1 | - | Frequency counting, sorting |
 | 2026 | 2 | - | Modular arithmetic, greedy algorithm |
 | 2026 | 3 | - | Geometry, grid-based analysis, rotated squares, deduplication with sets |
+| 2026 | 4 | - | String processing, periodicity, pattern matching with wildcards, brute force |
