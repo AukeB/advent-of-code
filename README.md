@@ -42,20 +42,20 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 
 | Year | Puzzle | Related to algorithm? | Description / tags |
 | --- | --- | --- | --- |
-| 2025 | 1 | - | Modular arithmetic, circular motion |
-| 2025 | 2 | - | Modular arithmetic, string processing, pattern matching |
-| 2025 | 3 | - | Arithmetic |
-| 2025 | 4 | Flood fill algorithm | Grid-based traversal, iterative propagation |
-| 2025 | 5 | - | Interval checking, linear scan |
-| 2025 | 6 | - | Matrix traversal, reverse computation, basic arithmetic |
-| 2025 | 7 | DFS / BFS | Tree traversal, graph simulation |
-| 2025 | 8 | MST / Kruskal's algorithm | MST, graph |
-| 2025 | 9 | Graham's scan / Jarvis march | Geometry, grid-based analysis, convex hulls |
-| 2025 | 10 | Simplex algorithm / Branch and Bound | Linear algebra, linear optimization, integer linear programming |
-| 2025 | 11 | DFS | Graph traversal, pathfinding, directed graphs, constraint-based traversal, recursive search |
-| 2025 | 12 | Bin packing / tiling problem | Bin packing problem, polyomino fitting problem, tiling problem, backtracking, CSP |
-| 2026 | 1 | - | Frequency counting, sorting |
-| 2026 | 2 | - | Modular arithmetic, cyclic sequences, ordering optimization |
-| 2026 | 3 | - | Geometry, grid-based analysis, vector rotation, combinatorics |
-| 2026 | 4 | - | String processing, periodicity, pattern matching with wildcards |
-| 2026 | 6 | BFS | Graph traversal, grid reconstruction, rotations and reflections |
+| 2025 | [1](notebooks/2025/2025_day_01.ipynb) | - | Modular arithmetic, circular motion |
+| 2025 | [2](notebooks/2025/2025_day_02.ipynb) | - | Modular arithmetic, string processing, pattern matching |
+| 2025 | [3](notebooks/2025/2025_day_03.ipynb) | - | Arithmetic |
+| 2025 | [4](notebooks/2025/2025_day_04.ipynb) | Flood fill algorithm | Grid-based traversal, iterative propagation |
+| 2025 | [5](notebooks/2025/2025_day_05.ipynb) | - | Interval checking, linear scan |
+| 2025 | [6](notebooks/2025/2025_day_06.ipynb) | - | Matrix traversal, reverse computation, basic arithmetic |
+| 2025 | [7](notebooks/2025/2025_day_07.ipynb) | DFS / BFS | Tree traversal, graph simulation |
+| 2025 | [8](notebooks/2025/2025_day_08.ipynb) | MST / Kruskal's algorithm | MST, graph |
+| 2025 | [9](notebooks/2025/2025_day_09.ipynb) | Graham's scan / Jarvis march | Geometry, grid-based analysis, convex hulls |
+| 2025 | [10](notebooks/2025/2025_day_10.ipynb) | Simplex algorithm / Branch and Bound | Linear algebra, linear optimization, integer linear programming |
+| 2025 | [11](notebooks/2025/2025_day_11.ipynb) | DFS | Graph traversal, pathfinding, directed graphs, constraint-based traversal, recursive search |
+| 2025 | [12](notebooks/2025/2025_day_12.ipynb) | Bin packing / tiling problem | Bin packing problem, polyomino fitting problem, tiling problem, backtracking, CSP |
+| 2026 | [1](notebooks/2026/2026_day_01.ipynb) | - | Frequency counting, sorting |
+| 2026 | [2](notebooks/2026/2026_day_02.ipynb) | - | Modular arithmetic, cyclic sequences, ordering optimization |
+| 2026 | [3](notebooks/2026/2026_day_03.ipynb) | - | Geometry, grid-based analysis, vector rotation, combinatorics |
+| 2026 | [4](notebooks/2026/2026_day_04.ipynb) | - | String processing, periodicity, pattern matching with wildcards |
+| 2026 | [6](notebooks/2026/2026_day_06.ipynb) | BFS | Graph traversal, grid reconstruction, rotations and reflections |
