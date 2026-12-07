@@ -164,7 +164,7 @@ def _(mo):
 @app.function
 # - Code from part 1 does not extend to part 2
 # - It could be because of this scenario. You have nodes A and D, for
-# which you already know the location. Then it could happen that B is 
+# which you already know the location. Then it could happen that B is
 # defined as in between A and C. And C is defined as in between B and D.
 # For that scenario, the code doesnt detect it yet. There could even be
 # longer of these 'in between' chains.
