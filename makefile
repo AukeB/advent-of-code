@@ -31,7 +31,6 @@ IPYNB_SKIP = $(addprefix notebooks/2026/, \
 	2026_day_08.py \
 	2026_day_09.py \
 	2026_day_10.py \
-	2026_day_11.py \
 	2026_day_12.py \
 )
 
