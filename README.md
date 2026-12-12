@@ -34,9 +34,11 @@ marimo is the development format. Each notebook is also exported to a Jupyter no
 
 | Year | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2015 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ✅ |   | ✅ | ✅ | ✅ | ✅  | ✅ |   |   |   |   |   |   |   |
-| 2025 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
-| 2026 | ✅ | ✅ | ✅ | ✅ |   | ✅ |   |   |   |   |   |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 2015 | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ |   | $\color{gold}{\bigstar}$ |   | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ |   |   |   |   |   |   |   |
+| 2025 | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+| 2026 | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{silver}{\bigstar}$ | $\color{gold}{\bigstar}$ | $\color{silver}{\bigstar}$ | $\color{silver}{\bigstar}$ |   |   | $\color{silver}{\bigstar}$ |   | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ | ➖ |
+
+$\color{gold}{\bigstar}$ both parts solved · $\color{silver}{\bigstar}$ only part 1 solved
 
 ## Algorithms and tags
 
